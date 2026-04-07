@@ -1,0 +1,8 @@
+{
+  "name": "store-analytics-dashboard",
+  "version": "1.0.0",
+  "description": "Multi-week store analytics dashboard powered by Claude AI",
+  "engines": {
+    "node": ">=18"
+  }
+}
